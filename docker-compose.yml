@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    # localhost only: the Cloudflare Tunnel on this server connects to it
+    ports:
+      - "127.0.0.1:5180:80"
