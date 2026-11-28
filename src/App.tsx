@@ -77,7 +77,7 @@ export default function App() {
         >
           <div className="nav-left">
             <a href="#" className="logo" aria-label="AIPADIT home">
-              <img src="/aipadit-logo.png" alt="" />
+              <span className="logo-mark" />
               <span className="brand">AIPADIT · ເອໄອປະດິດ</span>
             </a>
             <button
@@ -116,15 +116,8 @@ export default function App() {
         </motion.nav>
 
         <div className="video-wrap">
-          <motion.div
-            style={{ position: 'absolute', inset: 0 }}
-            initial={{ opacity: 0, scale: 1.05 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1.8, ease: EASE }}
-          >
-            <video className="video-light" src={VIDEO_LIGHT} autoPlay muted loop playsInline />
-            <video className="video-dark" src={VIDEO_DARK} autoPlay muted loop playsInline />
-          </motion.div>
+          <video className="video-light" src={VIDEO_LIGHT} autoPlay muted loop playsInline />
+          <video className="video-dark" src={VIDEO_DARK} autoPlay muted loop playsInline />
         </div>
 
         <div className="grid-overlay" aria-hidden="true">
