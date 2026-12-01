@@ -181,7 +181,7 @@ body { background: #184759; overflow-x: hidden; }
 }
 .lao-line { margin-top: 14px; font-size: 15px; line-height: 1.5; color: var(--fg-55); }
 .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-.btn { font-size: 13px; font-weight: 500; border-radius: 999px; padding: 12px 22px; transition: opacity .2s, background .2s; }
+.btn { display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 500; border-radius: 999px; padding: 12px 22px; transition: opacity .2s, background .2s; }
 .btn-dark { background: var(--fg); color: var(--bg); }
 .btn-dark:hover { opacity: .8; }
 .btn-outline { border: 1px solid color-mix(in srgb, var(--fg) 35%, transparent); }
