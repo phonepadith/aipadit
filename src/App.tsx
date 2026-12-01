@@ -152,6 +152,8 @@ export default function App() {
                 <br />
                 and Solution.
               </h1>
+              <p className="slogan">Building what&rsquo;s next</p>
+              <p className="tagline">Custom software · Application · AI — built in Laos</p>
               <p className="lao-line">ເຕັກໂນໂລຊີ ແລະ ວິທີແກ້ໄຂດ້ານ AI ຈາກລາວ</p>
             </motion.div>
             <motion.div
@@ -223,11 +225,17 @@ export default function App() {
         <footer id="about" className="site-footer">
           <div>
             <strong>AIPADIT · ເອໄອປະດິດ</strong>
+            <span className="slogan">Building what&rsquo;s next</span>
+            <br />
             AIPADIT Technology Co., Ltd · ບໍລິສັດ ເອໄອປະດິດ ເຕັກໂນໂລຊີ ຈຳກັດ
             <br />
             Vientiane Capital, Laos · ນະຄອນຫຼວງວຽງຈັນ, ສປປ ລາວ
           </div>
-          <span>© 2026 AIPADIT Technology Co., Ltd · ສະຫງວນລິຂະສິດ</span>
+          <span>
+            <a href="https://aipadit.com">aipadit.com</a> · <a href="mailto:team@aipadit.com">team@aipadit.com</a>
+            <br />
+            © 2026 AIPADIT Technology Co., Ltd · ສະຫງວນລິຂະສິດ
+          </span>
         </footer>
       </section>
     </div>

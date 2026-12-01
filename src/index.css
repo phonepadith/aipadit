@@ -28,6 +28,30 @@ button { font-family: inherit; }
 .site.dark { --bg: #184759; --fg: #ffffff; --soft: #2F5F74; --g1: #ffffff; --g2: #B4D3E1; }
 body { background: #184759; overflow-x: hidden; }
 
+/* banner style: misty slate gradient (dark theme) + film grain (both themes) */
+.site { position: relative; isolation: isolate; }
+.site::before, .site::after { content: ''; position: fixed; inset: 0; pointer-events: none; }
+.site::before {
+  z-index: -1;
+  background: radial-gradient(120% 90% at 75% 15%, #7193A5 0%, #4A7D94 35%, #184759 80%);
+  opacity: 0; transition: opacity 1.4s ease;
+}
+.dark::before { opacity: 1; }
+.site::after {
+  z-index: 60;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: .07; mix-blend-mode: overlay;
+}
+.dark::after { opacity: .18; }
+
+.slogan {
+  margin-top: 18px;
+  font-weight: 800; text-transform: uppercase;
+  font-size: clamp(1.1rem, 3.2vw, 1.75rem);
+  letter-spacing: -0.04em; line-height: 1;
+}
+.tagline { margin-top: 8px; font-size: 13px; color: var(--fg-55); }
+
 /* alpha shades of the foreground */
 .site { --fg-55: color-mix(in srgb, var(--fg) 55%, transparent); --fg-12: color-mix(in srgb, var(--fg) 12%, transparent); }
 
@@ -233,3 +257,5 @@ body { background: #184759; overflow-x: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .site, .video-wrap video, .grid-overlay, .logo img { transition: none; }
 }
+.site-footer .slogan { display: block; margin: 6px 0 10px; color: var(--fg); font-size: 20px; }
+.site-footer a:hover { color: var(--fg); }
